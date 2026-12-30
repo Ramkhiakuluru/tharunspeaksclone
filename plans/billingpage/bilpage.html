@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <h1>Billing Page</h1>
+    <p>Essential - cohort 18.0</p>
+    <div class="cost"></div>
+    <p>Lifetime</p>
+    <p>Please enter your details below:</p>
+
+    <p>If you click Buy now it will be automatically considered as you bought it  </p>
+    <form>
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Enter Name">
+        <br>
+        <small class="error" id="nameerror" style="display: none;">name should be in proper format</small>
+
+        <label for="email">email:</label>
+        <input id="email" type="email" placeholder="Enter email">
+        <br>
+        <small class="error"  id="emailerror" style="display: none;"></small>
+
+        <label for="phone">Phone</label>
+        <input id="phone" type="text" placeholder="Enter Phone">
+        <br>
+        <small class="error" id="phoneerror" style="display: none;"></small>
+        
+
+        <button id="submit" value="Submit" type="submit">Buy Now</button>
+        <div class="message" style="display: none;"></div>
+        
+
+
+
+    </form>
+    
+        <div style="display: none;" class="backcard">
+        <h1 style="color: rgb(219, 82, 44);">Congratulations!</h1>
+        You have successfully bought the plan.<br>
+        Please check your email for confirmation and further details.<br>
+        <h2>Thank you for choosing our service!</h2>
+        <button class="backbtn" onclick="window.location.href='../../index.html'">Back to Plan Page</button>
+    </div>
+    
+   
+    <script type="module"src="./script.js">
+
+    
+    </script>
+</body>
+</html>
