@@ -7,9 +7,6 @@ let nameregex=/^[a-zA-Z ]{2,30}$/;
 let emailregex=/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 let phoneregex=/^\d{10}$/;
 let isValid=true;
-function Event(e){
-
-}
 
 
 document.querySelector("form").addEventListener("submit",function Event(e){
